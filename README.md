@@ -1,4 +1,4 @@
-# Parcial 1 - Lenguajes de Programación
+# Parcial 1
 
 ---
 
@@ -8,6 +8,11 @@
 
 Se implementó un AFD en Python que reconoce movimientos de captura en ajedrez como `kbp X qn` o `bxr`. El autómata recorre la cadena carácter por carácter verificando que haya una pieza origen, seguida de una `X` y una pieza destino. La entrada se lee desde un archivo de texto y se imprime si cada línea es ACEPTA o NO ACEPTA.
 
+**Ejecutar:**
+```bash
+python3 ajedrez.py
+```
+
 
 ---
 
@@ -16,6 +21,11 @@ Se implementó un AFD en Python que reconoce movimientos de captura en ajedrez c
 **Expresión Regular:** `[A-Za-z][A-Za-z0-9]*`
 
 Se implementó un AFD en Python que reconoce identificadores válidos. El autómata verifica que la cadena empiece con una letra y continúe con letras o dígitos. La entrada se lee desde un archivo de texto con 5 pruebas: 3 que son aceptadas y 2 que son rechazadas.
+
+**Ejecutar:**
+```bash
+python3 segundo.py
+```
 
 **Pruebas:**
 | Cadena | Resultado |
@@ -50,11 +60,21 @@ Se comparó el rendimiento entre C como lenguaje imperativo compilado y Haskell 
 
 C ejecuta el algoritmo 50,000,000 veces de forma iterativa usando un ciclo `for`, mientras que Haskell lo hace de forma funcional pura con recursión. C terminó en **14.0725 segundos**, mientras que Haskell fue terminado por el sistema operativo (`Terminado (killed)`) debido a que las 500,000,000 iteraciones consumieron demasiados recursos de memoria y tiempo. Esto demuestra que C es significativamente más eficiente para operaciones intensivas.
 
+**Ejecutar C:**
+```bash
+gcc mcd.c -o mcd
+./mcd
+```
+
+**Ejecutar Haskell:**
+```bash
+ghc mcd.hs -o mcd_haskell
+./mcd_haskell
+```
+
 ### Resultado de ejecución:
 
-<img width="711" height="180" alt="Captura desde 2026-03-10 11-17-15" src="https://github.com/user-attachments/assets/bb5bedda-d664-44aa-94fd-7dad43516a0d" />
-
-
+![Compilación y ejecución](compilacion_4.png)
 
 ---
 
@@ -63,5 +83,11 @@ C ejecuta el algoritmo 50,000,000 veces de forma iterativa usando un ciclo `for`
 Se escribió un programa usando ANTLR con Python como lenguaje objetivo para calcular los primeros n términos de la serie de Maclaurin de e^x, cuya fórmula es `e^x = Σ (x^i / i!)`.
 
 La gramática `Maclaurin.g4` define la sintaxis `exp(x, n)` donde `x` es el valor y `n` los términos. ANTLR genera el lexer y parser que validan la entrada, y Python calcula la sumatoria. La entrada viene de un archivo de texto y la salida se muestra por consola.
+
+**Ejecutar:**
+```bash
+antlr4 -Dlanguage=Python3 Maclaurin.g4
+python3 main.py
+```
 
 **Ejemplo:** entrada `exp(1, 10)` → salida `Resultado: 2.7182818011463845`
