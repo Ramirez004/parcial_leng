@@ -74,7 +74,8 @@ ghc mcd.hs -o mcd_haskell
 
 ### Resultado de ejecución:
 
-![Compilación y ejecución](compilacion_4.png)
+
+<img width="711" height="180" alt="Captura desde 2026-03-10 11-17-15" src="https://github.com/user-attachments/assets/eed4e0e2-2eaf-4da6-974e-3542031590a5" />
 
 ---
 
